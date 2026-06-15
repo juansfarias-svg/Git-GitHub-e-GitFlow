@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 9f5766c16dd7a55222e8d9175c920350b4893316 Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481667 +0000	commit (initial): feat: estrutura inicial do projeto
+9f5766c16dd7a55222e8d9175c920350b4893316 8c89f5b73ad96322f72b24cbc880ab7485e8f419 Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481667 +0000	commit: feat: adiciona estrutura basica do HTML
+8c89f5b73ad96322f72b24cbc880ab7485e8f419 66bf7fc361fee94faaf857c7743e7bba9403cf67 Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481667 +0000	commit: feat: adiciona estilos iniciais
+66bf7fc361fee94faaf857c7743e7bba9403cf67 b5d34b0d4ea58c73e5bce6c84c149c398ca7e289 Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481667 +0000	commit: feat: adiciona dados iniciais do cardapio
+b5d34b0d4ea58c73e5bce6c84c149c398ca7e289 800fe4eb6d261ddff3bcc282226f91ba7bc9c9b6 Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481667 +0000	merge feature/pagina-promocoes: Merge made by the 'ort' strategy.
+800fe4eb6d261ddff3bcc282226f91ba7bc9c9b6 b7c07b68227f321eef242d1788f8a93b35d672d3 Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481667 +0000	commit: test: adiciona alteracao errada no fundo
+b7c07b68227f321eef242d1788f8a93b35d672d3 30d3cbd0b4ecc6b3e877670233b7e74e624ff0bc Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481667 +0000	revert: Revert "test: adiciona alteracao errada no fundo"
+30d3cbd0b4ecc6b3e877670233b7e74e624ff0bc 7a40b222e6ddaaf3d3b78b6605a5c364300978aa Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481671 +0000	merge release/1.0.0: Merge made by the 'ort' strategy.
+7a40b222e6ddaaf3d3b78b6605a5c364300978aa e88e05d94e093676769579f8c83c4fbd3b1d8ff7 Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481674 +0000	merge hotfix/correcao-titulo: Merge made by the 'ort' strategy.
+e88e05d94e093676769579f8c83c4fbd3b1d8ff7 1bf51bd3e363d9bcd8a3241acdd9a6775d20208c Juan Silva Farias <juan.s.farias@academico.unirv.edu.br> 1781481726 +0000	commit: docs: adiciona respostas conceituais
